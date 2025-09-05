@@ -1,0 +1,68 @@
+# 🌌 Multiverse AI - Unified LLM Interface
+
+🚀 **Project Overview**  
+**Multiverse AI** is a cutting-edge platform that unifies access to multiple **Large Language Models (LLMs)** into one seamless interface.  
+Instead of juggling between **OpenAI GPT**, **Google Gemini**, and **Anthropic Claude**, users can submit a single query and instantly receive responses from all providers — all in one place.
+
+This project is designed to **eliminate context switching, streamline workflows, and boost productivity** for developers, researchers, and AI enthusiasts.
+
+---
+
+## ✨ Features
+
+- 🔗 **Unified LLM Gateway** – Query **Gemini, GPT, and Claude** simultaneously via **OpenRouter**.
+- ⚡ **Single Query, Multiple Insights** – No need to jump across platforms; compare answers side by side.
+- 🎨 **Modern & Intuitive UI** – Built with **React + TypeScript** and styled with sleek UI libraries.
+- 🔒 **Scalable & Secure** – API requests are managed efficiently with OpenRouter integration.
+- 📈 **Productivity Boost** – Eliminates fragmented workflows and empowers users to focus on results.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend**: React.js, TypeScript
+- **UI**: Modern UI Libraries (Tailwind CSS / ShadCN / Material UI)
+- **LLM Integration**: Google Gemini, OpenAI GPT, Anthropic Claude
+- **Middleware**: OpenRouter API for streamlined multi-model requests
+
+---
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+
+- Node.js installed on your machine
+- OpenRouter API key ([Get one here](https://openrouter.ai))
+- Basic knowledge of React/TypeScript
+
+### Steps
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/multiverse-ai.git
+   ```
+2. **Install dependencies**
+
+   ```bash
+    npm install
+
+   ```
+
+3. **Set up environment variables**
+   Create a .env file in the root directory and add your OpenRouter API key:
+
+   ```bash
+   VITE_OPENROUTER_API_KEY=your_api_key_here
+
+   ```
+
+4. **Run the application**
+   ```bash
+   npm run dev
+   ```
+
+**Open the app in your browser at:**
+
+```bash
+👉 http://localhost:5173
+```
